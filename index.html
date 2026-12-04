@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="用一張地圖理解機器學習、深度學習、大型語言模型與影像辨識。">
+  <title>AI 學習地圖｜ML × DL × LLM × CV</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress-bar"><span id="progress"></span></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top"><span class="brand-mark">∿</span><span>AI 學習地圖</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">選單</button>
+      <nav id="primary-nav" class="primary-nav" aria-label="主要導覽">
+        <a href="#map">全貌</a><a href="#ml">機器學習</a><a href="#dl">深度學習</a><a href="#llm">大型語言模型</a><a href="#vision">影像辨識</a><a href="#compare">比較</a><a href="#sources">來源</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>給初學者的概念導航</p>
+          <h1>從資料到能力，<br><em>看懂 AI 的四個面向</em></h1>
+          <p class="hero-lead">機器學習是方法，深度學習是其中一條強大的路徑；大型語言模型是以語言為主的模型家族，而影像辨識則是電腦視覺裡的一組任務。</p>
+          <div class="hero-actions"><a class="button button-primary" href="#map">先看全貌 <span>↓</span></a><a class="button button-ghost" href="#compare">直接比較</a></div>
+          <div class="hero-note"><span class="note-icon">✦</span><span>閱讀方式：先建立關係，再深入每個模組；每段都附上可延伸的原始資料。</span></div>
+        </div>
+        <div class="hero-art" aria-label="AI 四面向的抽象視覺圖">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-core"><span class="core-kicker">LEARN</span><strong>AI</strong><span class="core-caption">理解・建模・驗證</span></div>
+          <div class="floating-label label-ml"><span>01</span>ML</div><div class="floating-label label-dl"><span>02</span>DL</div><div class="floating-label label-llm"><span>03</span>LLM</div><div class="floating-label label-cv"><span>04</span>CV</div>
+          <div class="scan-line"></div>
+        </div>
+      </div>
+      <div class="container hero-metrics"><div class="metric"><strong>4</strong><span>個互相連動的概念</span></div><div class="metric"><strong>3</strong><span>種常見學習訊號</span></div><div class="metric"><strong>1</strong><span>張比較地圖</span></div></div>
+    </section>
+
+    <section class="section-pad section-soft" id="map">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">01 / OVERVIEW</p><h2>先把關係放進腦中</h2></div><p class="section-intro">最常見的混淆，是把「方法、模型、任務」放在同一層比較。下面這張圖先把它們拆開。</p></div>
+        <div class="relationship-card">
+          <div class="relationship-copy">
+            <p class="kicker">一張圖讀懂</p><h3>四者不是四個平行世界</h3><p>可以把它想成三種不同的問法：</p>
+            <div class="question-list">
+              <div><span class="q-number">A</span><span><b>怎麼從資料學規則？</b><small>→ 機器學習</small></span></div>
+              <div><span class="q-number">B</span><span><b>怎麼讓模型自己形成表示？</b><small>→ 深度學習</small></span></div>
+              <div><span class="q-number">C</span><span><b>在特定資料與任務上要完成什麼？</b><small>→ 語言模型、影像辨識等應用</small></span></div>
+            </div>
+            <p class="callout"><strong>關鍵：</strong>LLM 通常是深度學習模型；影像辨識是任務領域，既能用 CNN，也能用 Vision Transformer 等架構。</p>
+          </div>
+          <div class="relationship-visual">
+            <svg viewBox="0 0 600 360" role="img" aria-labelledby="map-title map-desc">
+              <title id="map-title">人工智慧、機器學習、深度學習、大型語言模型與影像辨識的關係</title><desc id="map-desc">AI 包含機器學習，機器學習包含深度學習；大型語言模型是深度學習下的語言模型家族，影像辨識是電腦視覺中的任務領域。</desc>
+              <rect x="22" y="20" width="556" height="318" rx="28" fill="#101b2f" stroke="#314666" stroke-width="2"/><text x="50" y="58" fill="#9eabc2" font-size="13" letter-spacing="3">AI / 人工智慧</text>
+              <rect x="48" y="76" width="504" height="228" rx="22" fill="#182842" stroke="#54d8ca" stroke-width="2"/><text x="74" y="111" fill="#dbe7f7" font-size="14">ML / 機器學習</text>
+              <rect x="73" y="126" width="294" height="151" rx="18" fill="#223856" stroke="#ffc857" stroke-width="2"/><text x="96" y="159" fill="#fff5d6" font-size="14">DL / 深度學習</text>
+              <rect x="99" y="178" width="120" height="70" rx="14" fill="#2a4964" stroke="#ff7d6e" stroke-width="2"/><text x="119" y="208" fill="#fff0ed" font-size="14">LLM</text><text x="119" y="229" fill="#ffb9b2" font-size="11">語言模型家族</text>
+              <rect x="246" y="178" width="96" height="70" rx="14" fill="#2a4964" stroke="#87a7ff" stroke-width="2"/><text x="267" y="208" fill="#edf1ff" font-size="14">CNN / ViT</text><text x="269" y="229" fill="#bfcfff" font-size="11">視覺架構</text>
+              <rect x="390" y="126" width="135" height="151" rx="18" fill="#173a47" stroke="#54d8ca" stroke-width="2" stroke-dasharray="6 5"/><text x="414" y="164" fill="#d9fffb" font-size="14">影像辨識</text><text x="414" y="187" fill="#8ddfd6" font-size="11">任務領域</text><text x="414" y="216" fill="#d9fffb" font-size="12">分類</text><text x="414" y="237" fill="#d9fffb" font-size="12">偵測</text><text x="414" y="258" fill="#d9fffb" font-size="12">分割</text>
+              <path d="M367 204 C376 204 382 204 390 204" fill="none" stroke="#87a7ff" stroke-width="2" stroke-dasharray="4 4"/><text x="50" y="326" fill="#7385a2" font-size="11">包含關係 ≠ 同義詞；模型與任務可以自由組合</text>
+            </svg>
+          </div>
+        </div>
+        <div class="concept-grid">
+          <article class="concept-card card-ml"><div class="card-top"><span class="index">01</span><span class="tag">方法</span></div><div class="concept-icon">↗</div><h3>機器學習</h3><p>用資料與目標函數，讓模型學會對新資料做預測或決策。</p><a href="#ml">看核心概念 <span>→</span></a></article>
+          <article class="concept-card card-dl"><div class="card-top"><span class="index">02</span><span class="tag">方法家族</span></div><div class="concept-icon">⌁</div><h3>深度學習</h3><p>使用多層神經網路，從原始輸入逐層學出更抽象的表示。</p><a href="#dl">看核心概念 <span>→</span></a></article>
+          <article class="concept-card card-llm"><div class="card-top"><span class="index">03</span><span class="tag">語言模型</span></div><div class="concept-icon">Aa</div><h3>大型語言模型</h3><p>以大量文字預訓練，學習語言序列的統計結構並生成內容。</p><a href="#llm">看核心概念 <span>→</span></a></article>
+          <article class="concept-card card-cv"><div class="card-top"><span class="index">04</span><span class="tag">任務領域</span></div><div class="concept-icon">◉</div><h3>影像辨識</h3><p>讓系統從像素中辨認物件、位置、類別或像素級範圍。</p><a href="#vision">看核心概念 <span>→</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="ml">
+      <div class="container">
+        <div class="section-heading split-heading"><div><p class="eyebrow">02 / MACHINE LEARNING</p><h2>機器學習：<br><em>從樣本歸納規則</em></h2></div><div class="definition-box"><span class="definition-label">一句話</span><p>給模型資料、目標與回饋，讓它把經驗轉成可泛化的預測。</p></div></div>
+        <div class="two-col">
+          <div><p class="body-copy">傳統程式通常由人寫出規則；機器學習則把規則的一部分交給演算法從資料中估計。資料可分成 <b>特徵</b>（輸入）與 <b>標籤</b>（想預測的答案），訓練時模型調整參數，使損失函數下降。</p><div class="mini-diagram"><div class="flow-step"><span>01</span><strong>資料</strong><small>特徵 x<br>標籤 y</small></div><div class="flow-arrow">→</div><div class="flow-step active"><span>02</span><strong>模型</strong><small>參數 θ<br>學習規則</small></div><div class="flow-arrow">→</div><div class="flow-step"><span>03</span><strong>預測</strong><small>新輸入 x′<br>輸出 ŷ</small></div></div></div>
+          <div class="learning-modes"><div class="mode-tabs" role="tablist" aria-label="學習方式"><button class="mode-tab active" role="tab" aria-selected="true" data-mode="supervised">監督式</button><button class="mode-tab" role="tab" aria-selected="false" data-mode="unsupervised">非監督式</button><button class="mode-tab" role="tab" aria-selected="false" data-mode="reinforcement">強化式</button></div><div class="mode-panels"><div class="mode-panel active" data-panel="supervised"><span class="mode-mark">y</span><div><h3>有標籤，學輸入到答案的映射</h3><p>例：用房屋特徵預測價格、用郵件內容判斷是否為垃圾信。</p></div></div><div class="mode-panel" data-panel="unsupervised"><span class="mode-mark">◎</span><div><h3>沒有標籤，找資料的結構</h3><p>例：分群相似客戶、壓縮或探索高維資料的表示。</p></div></div><div class="mode-panel" data-panel="reinforcement"><span class="mode-mark">+</span><div><h3>用回饋，學在環境中做決策</h3><p>例：代理人依獎勵學習走迷宮或控制機器人。</p></div></div></div></div>
+        </div>
+        <div class="principle-row"><div class="principle"><span class="principle-icon">∑</span><div><h3>損失 Loss</h3><p>量化「預測離答案有多遠」。訓練的目標通常是讓它下降。</p></div></div><div class="principle"><span class="principle-icon">∇</span><div><h3>梯度下降</h3><p>沿著損失變小的方向調整參數；學習率決定每一步走多大。</p></div></div><div class="principle"><span class="principle-icon">⇄</span><div><h3>泛化 Generalization</h3><p>真正的考試是未看過的資料；只記住訓練集叫過擬合。</p></div></div></div>
+        <div class="source-inline"><span>原理依據</span><a href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noreferrer">Google Machine Learning Crash Course ↗</a><a href="https://developers.google.com/machine-learning/crash-course/overfitting/overfitting" target="_blank" rel="noreferrer">Overfitting ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-pad section-dark" id="dl">
+      <div class="container">
+        <div class="section-heading split-heading light-heading"><div><p class="eyebrow">03 / DEEP LEARNING</p><h2>深度學習：<br><em>表示也由模型學出來</em></h2></div><div class="definition-box dark-definition"><span class="definition-label">一句話</span><p>把許多可微分的層疊在一起，從輸入逐層組合出有用的特徵表示。</p></div></div>
+        <div class="deep-grid"><div class="network-visual"><div class="network-caption"><span>FEATURE HIERARCHY</span><small>抽象程度 ↑</small></div><div class="neural-network" aria-label="神經網路逐層提取特徵示意"><div class="network-layer layer-input"><i></i><i></i><i></i><i></i><label>像素<br>tokens</label></div><div class="network-connector">···</div><div class="network-layer layer-hidden"><i></i><i></i><i></i><i></i><i></i><label>局部模式</label></div><div class="network-connector">···</div><div class="network-layer layer-hidden second"><i></i><i></i><i></i><i></i><i></i><label>組合概念</label></div><div class="network-connector">···</div><div class="network-layer layer-output"><i></i><i></i><i></i><label>任務輸出</label></div></div><div class="backprop-label">← 誤差透過反向傳播調整權重</div></div>
+          <div class="deep-copy"><p class="body-copy light-copy">「深」不是只有層數多，而是模型能把低階訊號逐層轉成較高階的表示：像素可以變成邊緣、形狀、物件；token 可以變成語意、關係與上下文。</p><div class="feature-list"><div><span>01</span><h3>端到端</h3><p>常能直接從較原始的資料學到任務輸出，減少手工設計特徵。</p></div><div><span>02</span><h3>可微分</h3><p>透過反向傳播取得梯度，讓大量參數可用數值最佳化。</p></div><div><span>03</span><h3>資料與算力敏感</h3><p>性能往往受資料品質、模型規模、硬體與訓練策略共同影響。</p></div></div></div>
+        </div>
+        <div class="equation-card"><span class="equation-label">最小化</span><code>θ* = arg min<sub>θ</sub> L(f<sub>θ</sub>(x), y)</code><span class="equation-explain">找到能讓預測誤差 L 變小的參數 θ</span></div>
+        <div class="source-inline dark-source"><span>延伸閱讀</span><a href="https://www.deeplearningbook.org/contents/intro.html" target="_blank" rel="noreferrer">Deep Learning Book · Introduction ↗</a><a href="https://docs.pytorch.org/tutorials/beginner/basics/intro.html" target="_blank" rel="noreferrer">PyTorch Learn the Basics ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="llm">
+      <div class="container">
+        <div class="section-heading split-heading"><div><p class="eyebrow">04 / LARGE LANGUAGE MODELS</p><h2>大型語言模型：<br><em>把語言變成可計算的序列</em></h2></div><div class="definition-box"><span class="definition-label">一句話</span><p>在大量文字上預訓練的語言模型，通常以 Transformer 為骨幹，學習預測與生成 token。</p></div></div>
+        <div class="llm-pipeline"><div class="llm-stage"><span class="stage-no">01</span><div class="stage-icon">▦</div><h3>Tokenize</h3><p>把文字切成 token，轉成模型能處理的序列。</p></div><div class="stage-line"></div><div class="llm-stage"><span class="stage-no">02</span><div class="stage-icon">◎</div><h3>Transformer</h3><p>用自注意力整合序列中不同位置的上下文。</p></div><div class="stage-line"></div><div class="llm-stage"><span class="stage-no">03</span><div class="stage-icon">↗</div><h3>Pre-train</h3><p>大量文字訓練，常見目標是預測下一個 token。</p></div><div class="stage-line"></div><div class="llm-stage"><span class="stage-no">04</span><div class="stage-icon">✦</div><h3>Adapt</h3><p>透過提示、微調或其他對齊方式服務任務。</p></div></div>
+        <div class="llm-detail-grid"><div class="technical-card"><div class="technical-head"><span class="tag">核心機制</span><h3>自注意力在做什麼？</h3></div><p>對每個 token，模型會計算它與其他 token 的關聯，依權重聚合上下文。這讓序列中的遠距關係能被一起處理，也使 Transformer 的訓練更容易平行化。</p><div class="attention-demo" aria-label="注意力權重示意"><span class="token muted">模型</span><span class="token focus">學習</span><span class="token">語言</span><span class="token">中的</span><span class="token focus-soft">關係</span><div class="attention-lines"><i></i><i></i><i></i></div></div></div><div class="technical-card accent-card"><div class="technical-head"><span class="tag">不要混淆</span><h3>LLM ≠ 聊天機器人</h3></div><p>LLM 是模型；聊天產品是模型加上提示管理、工具、記憶、檢索、權限與介面。模型能生成語句，不代表每個句子都是真實或經過查證。</p><div class="risk-tags"><span>幻覺</span><span>偏見</span><span>資料外推</span><span>評估</span></div></div></div>
+        <div class="source-inline"><span>原始研究</span><a href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noreferrer">Attention Is All You Need ↗</a><a href="https://arxiv.org/abs/1810.04805" target="_blank" rel="noreferrer">BERT ↗</a><a href="https://arxiv.org/abs/2005.14165" target="_blank" rel="noreferrer">Language Models are Few-Shot Learners ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-pad section-soft" id="vision">
+      <div class="container">
+        <div class="section-heading split-heading"><div><p class="eyebrow">05 / COMPUTER VISION</p><h2>影像辨識：<br><em>從像素回答視覺問題</em></h2></div><div class="definition-box"><span class="definition-label">一句話</span><p>電腦視覺任務的總稱之一：從影像中找出「是什麼、在哪裡、範圍多大」。</p></div></div>
+        <div class="vision-showcase"><div class="vision-image"><div class="image-grid"></div><div class="fake-object object-one"><span>car</span></div><div class="fake-object object-two"><span>tree</span></div><div class="pixel-label">INPUT / IMAGE</div></div><div class="vision-results"><div class="result-row"><span class="result-type">分類</span><div><strong>這張圖是什麼？</strong><small>輸出一個或多個類別機率</small></div><b>92%</b></div><div class="result-row"><span class="result-type">偵測</span><div><strong>物件在哪裡？</strong><small>輸出類別與 bounding box</small></div><b>87%</b></div><div class="result-row"><span class="result-type">分割</span><div><strong>每個像素屬於誰？</strong><small>輸出像素級的遮罩</small></div><b>81%</b></div></div></div>
+        <div class="vision-bottom"><div class="vision-note"><span class="note-number">A</span><div><h3>CNN 的歸納偏好</h3><p>卷積核在局部區域滑動，能利用鄰近像素與權重共享來提取邊緣、紋理等模式。</p></div></div><div class="vision-note"><span class="note-number">B</span><div><h3>轉移學習</h3><p>先用大資料集學通用視覺表示，再針對小型目標資料微調，常能降低資料與訓練成本。</p></div></div><div class="vision-note"><span class="note-number">C</span><div><h3>評估要看任務</h3><p>分類常看 accuracy；偵測與分割還需看 IoU、precision/recall 等更細的指標。</p></div></div></div>
+        <div class="source-inline"><span>官方教學／論文</span><a href="https://www.tensorflow.org/tutorials/images/cnn" target="_blank" rel="noreferrer">TensorFlow CNN tutorial ↗</a><a href="https://arxiv.org/abs/1512.03385" target="_blank" rel="noreferrer">Deep Residual Learning for Image Recognition ↗</a><a href="https://doi.org/gbhhxs" target="_blank" rel="noreferrer">AlexNet / ImageNet classification ↗</a></div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="compare">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">06 / COMPARE</p><h2>一張表，看清楚差別</h2></div><p class="section-intro">不要問哪個「比較厲害」；先問資料型態、任務目標與錯誤成本。</p></div>
+        <div class="table-wrap"><table class="compare-table"><thead><tr><th>面向</th><th><span class="dot dot-ml"></span>機器學習</th><th><span class="dot dot-dl"></span>深度學習</th><th><span class="dot dot-llm"></span>大型語言模型</th><th><span class="dot dot-cv"></span>影像辨識</th></tr></thead><tbody>
+          <tr><th>它是什麼？</th><td>從資料學規則的方法總稱</td><td>多層神經網路的方法家族</td><td>大規模預訓練的語言模型家族</td><td>電腦視覺中的任務領域</td></tr>
+          <tr><th>主要輸入</th><td>表格、文字、聲音、影像等</td><td>可處理高維資料</td><td>token 序列（也可延伸多模態）</td><td>像素、影格、影像特徵</td></tr>
+          <tr><th>典型輸出</th><td>類別、數值、分群、決策</td><td>任務依架構而定</td><td>下一個 token／文字序列</td><td>類別、框、遮罩、特徵</td></tr>
+          <tr><th>常見模型</th><td>線性模型、樹、SVM</td><td>CNN、RNN、Transformer</td><td>Decoder-only／Encoder／Encoder–decoder</td><td>CNN、ViT、偵測器、分割網路</td></tr>
+          <tr><th>資料標註</th><td>監督式需要標籤；也可無監督</td><td>常需要大量資料或預訓練</td><td>預訓練可用未標註文字；下游可再對齊</td><td>依任務需要類別、框或像素標註</td></tr>
+          <tr><th>主要風險</th><td>資料偏差、過擬合、分布改變</td><td>資源成本、可解釋性、泛化</td><td>幻覺、偏見、上下文與安全</td><td>遮擋、光線、域偏移、標註噪聲</td></tr>
+        </tbody></table></div>
+        <p class="table-caption">讀法提示：同一個「影像辨識」任務，可以使用深度學習方法；同一個深度學習骨幹，也可以服務文字或影像。</p>
+      </div>
+    </section>
+
+    <section class="section-pad section-dark" id="synthesis">
+      <div class="container"><div class="section-heading light-heading"><div><p class="eyebrow">07 / SYNTHESIS</p><h2>四個統整說明</h2></div><p class="section-intro">把概念放回真實專案時，以下四個觀點最值得反覆使用。</p></div>
+        <div class="synthesis-grid">
+          <article class="synthesis-card"><span class="synthesis-no">01</span><h3>層級關係</h3><p>ML 是大傘；DL 是 ML 裡以多層神經網路為核心的一支；LLM 常是 DL 的語言模型應用；影像辨識則描述「要解什麼視覺問題」。因此它們可以同時出現在一個專案裡。</p><div class="synthesis-footer">方法 → 架構 → 任務</div></article>
+          <article class="synthesis-card"><span class="synthesis-no">02</span><h3>表示如何取得</h3><p>傳統 ML 常由人先設計特徵，再讓模型學決策；DL 傾向讓網路從資料中一起學表示與決策。差別不在於「有沒有特徵」，而在特徵工程的責任如何分配。</p><div class="synthesis-footer">手工特徵 ↔ 學習表示</div></article>
+          <article class="synthesis-card"><span class="synthesis-no">03</span><h3>預測與生成</h3><p>分類、回歸與偵測多半回答「輸入屬於哪裡／是什麼」；LLM 常回答「接下來生成什麼」。生成能力不等於事實保證，評估必須回到任務與錯誤成本。</p><div class="synthesis-footer">判別 → 生成 → 驗證</div></article>
+          <article class="synthesis-card"><span class="synthesis-no">04</span><h3>選型的順序</h3><p>先定義使用者問題與成功指標，再盤點資料、標註、延遲、成本與風險，最後才挑模型。模型越大不代表越適合；可維護、可評估與可部署同樣重要。</p><div class="synthesis-footer">問題 → 資料 → 評估 → 模型</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad" id="roadmap"><div class="container roadmap-grid"><div><p class="eyebrow">08 / NEXT STEPS</p><h2>建議的學習順序</h2><p class="section-intro">用「概念 → 小實驗 → 評估 → 反思」循環，而不是只背模型名稱。</p></div><div class="roadmap">
+      <div class="road-step"><span>01</span><div><h3>先學 ML 語言</h3><p>特徵、標籤、損失、訓練／驗證／測試、泛化。</p></div></div><div class="road-step"><span>02</span><div><h3>再做小型 DL</h3><p>用 PyTorch 或 TensorFlow 跑一個分類器，看懂 forward、loss、backward。</p></div></div><div class="road-step"><span>03</span><div><h3>分流到 LLM 或視覺</h3><p>文字走 token、attention、生成評估；影像走 CNN、增強、偵測與分割。</p></div></div><div class="road-step"><span>04</span><div><h3>做一個可驗證專案</h3><p>寫清楚資料、基準線、指標、失敗案例與部署限制。</p></div></div>
+    </div></div></section>
+
+    <section class="section-pad section-soft quiz-section" id="quiz"><div class="container quiz-wrap"><div><p class="eyebrow">QUICK CHECK</p><h2>用一題檢查是否分清楚</h2><p>「給定一張街景照片，框出所有汽車的位置」最直接屬於哪一類？</p></div><div class="quiz-options" role="group" aria-label="選擇答案"><button data-correct="false">大型語言模型</button><button data-correct="true">影像辨識／物件偵測</button><button data-correct="false">非監督式分群</button><p class="quiz-feedback" aria-live="polite"></p></div></div></section>
+
+    <section class="section-pad sources-section" id="sources"><div class="container"><div class="section-heading"><div><p class="eyebrow">09 / SOURCES</p><h2>資料來源與延伸閱讀</h2></div><p class="section-intro">本頁以官方教學、原始論文與作者公開教材為主；概念敘述經過整理與改寫。</p></div>
+      <div class="source-grid">
+        <a class="source-card" href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noreferrer"><span class="source-kind">官方課程</span><strong>Google Machine Learning Crash Course</strong><small>線性回歸、損失、梯度下降、過擬合與分類評估</small><span class="source-arrow">↗</span></a>
+        <a class="source-card" href="https://www.deeplearningbook.org/contents/intro.html" target="_blank" rel="noreferrer"><span class="source-kind">公開教材</span><strong>Deep Learning — Goodfellow, Bengio, Courville</strong><small>深度學習概念、表示學習與神經網路背景</small><span class="source-arrow">↗</span></a>
+        <a class="source-card" href="https://arxiv.org/abs/1706.03762" target="_blank" rel="noreferrer"><span class="source-kind">原始論文</span><strong>Attention Is All You Need</strong><small>Transformer 與自注意力架構的原始論文</small><span class="source-arrow">↗</span></a>
+        <a class="source-card" href="https://arxiv.org/abs/2005.14165" target="_blank" rel="noreferrer"><span class="source-kind">原始論文</span><strong>Language Models are Few-Shot Learners</strong><small>GPT-3 與大規模語言模型的 few-shot 實驗</small><span class="source-arrow">↗</span></a>
+        <a class="source-card" href="https://www.tensorflow.org/tutorials/images/cnn" target="_blank" rel="noreferrer"><span class="source-kind">官方教學</span><strong>TensorFlow CNN Tutorial</strong><small>以 CIFAR 影像分類示範卷積、池化與訓練</small><span class="source-arrow">↗</span></a>
+        <a class="source-card" href="https://docs.pytorch.org/tutorials/beginner/basics/intro.html" target="_blank" rel="noreferrer"><span class="source-kind">官方教學</span><strong>PyTorch Learn the Basics</strong><small>資料、模型、自動微分、最佳化與儲存流程</small><span class="source-arrow">↗</span></a>
+      </div>
+      <div class="source-note"><span>研究閱讀提醒</span><p>論文中的實驗結果是在特定資料集、計算資源與評估設定下得到；閱讀時要同時看資料、基準線、指標與限制，避免把單一結果當成普遍結論。</p></div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-wrap"><div><span class="brand-mark small">∿</span><span>AI 學習地圖</span></div><p>一份可持續更新的繁體中文概念導覽 · 2026</p><a href="#top">回到頂端 ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
+
